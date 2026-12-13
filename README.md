@@ -88,15 +88,14 @@ automation** meet:
 
 ## 🌍 Languages
 
-🇩🇪 German · 🇬🇧 English <!-- add more, e.g. 🇸🇦 Arabic -->
+🇩🇪 German · 🇬🇧 English · 🇫🇷 French · 🇸🇦 Arabic
 
 ---
 
 ## 📫 Let's connect
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:mathwithabel@gmail.com"><img src="https://img.shields.io/badge/Email-mathwithabel%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 💬 Open to opportunities in **Data Engineering, Cyber Security and AI Automation** – feel free to reach out!
