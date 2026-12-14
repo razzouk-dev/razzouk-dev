@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Noreddine Razzouk 👋</h1>
-<h3 align="center">Mathematician · Data &amp; Database Engineering · Cyber Security · AI Automation</h3>
+<h3 align="center">Mathematician · Data &amp;  Database Engineering · Cyber Security · AI Automation</h3>
 
 <p align="center">
   <a href="mailto:mathwithabel@gmail.com"><img src="https://img.shields.io/badge/Email-mathwithabel%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
